@@ -2,6 +2,30 @@
 
 An end-to-end Data Analytics and Business Intelligence project focused on analyzing vehicle fuel efficiency and fuel price trends across India using Python, Power BI, and modern data visualization techniques.
 
+## Analytics Flow
+```text
+Raw Data
+(Cars_India.csv, petrol.csv, diesel.csv)
+                ↓
+Data Cleaning & Transformation
+(Python, Pandas, NumPy)
+                ↓
+Exploratory Data Analysis
+(Matplotlib, Seaborn)
+                ↓
+Business Intelligence Layer
+(Power BI, DAX, Power Query)
+                ↓
+Interactive Dashboard Website
+(HTML, CSS, JavaScript, Chart.js)
+                ↓
+Business Insights & Reporting
+```
+
+---
+
+<img src="images/preview.png" width="100%">
+
 ---
 
 # 📌 Project Overview
