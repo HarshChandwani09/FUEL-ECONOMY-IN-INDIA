@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fuel Economy in India | Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <div class="dashboard-shell">
+    <aside class="sidebar">
+      <div class="logo">⛽</div>
+      <h2><strong>FUEL ECONOMY </strong><br>India</h2>
+      <p>FUEL PRICES AND VEHICLE ANALYSIS DASHBOARD</p>
+      <nav>
+        <a href="#overview">KPI's</a>
+        <a href="#fuel-prices">Fuel Prices</a>
+        <a href="#vehicle-analysis">Vehicle Analysis</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <section class="topbar" id="overview">
+        <div>
+          <h1>Fuel Economy in India</h1>
+          <p class="subtitle">Interactive dashboard based on vehicle mileage, petrol prices and diesel prices.</p>
+        </div>
+        <div class="date-pill">
+          <span>TILL DATE</span>
+          <strong id="latestDate"></strong>
+        </div>
+      </section>
+      <h2 class="kpi-grid four-kpis-title">Key Performance Indicators</h2>
+      <section class="kpi-grid four-kpis">
+        <article class="kpi-card accent-blue"><span>Total Car Models</span><strong id="carsCount"></strong><small>Models
+            analyzed</small></article>
+        <article class="kpi-card accent-purple"><span>Date Range in Years</span><strong
+            id="dateRangeYears"></strong><small>Fuel price history</small></article>
+        <article class="kpi-card accent-green"><span>Topmost Average Efficiency</span><strong
+            id="bestAvgEfficiency"></strong><small id="bestEfficiencyCar">Highest model efficiency</small></article>
+        <article class="kpi-card accent-orange"><span>Best Fuel Type</span><strong id="bestFuelType"></strong><small
+            id="bestFuelTypeValue"></small></article>
+      </section>
+
+      <section class="section-title" id="fuel-prices">
+        <p>Section 01</p>
+        <h2>Fuel Prices</h2>
+      </section>
+
+      <section class="chart-grid">
+        <article class="chart-card wide">
+          <div class="card-heading">
+            <div>
+              <p>Trend Analysis</p>
+              <h3>Petrol vs Diesel Price Trends Over Time</h3>
+            </div><span>Monthly Average</span>
+          </div>
+          <div class="chart-box large"><canvas id="priceTrendChart"></canvas></div>
+        </article>
+
+        <article class="chart-card wide">
+          <div class="card-heading">
+            <div>
+              <p>State Comparison</p>
+              <h3>Top States with Highest Petrol and Diesel Prices</h3>
+            </div>
+          </div>
+          <div class="chart-box"><canvas id="stateChart"></canvas></div>
+        </article>
+      </section>
+
+      <section class="section-title" id="vehicle-analysis">
+        <p>Section 02</p>
+        <h2>Vehicle Analysis</h2>
+      </section>
+
+      <section class="aura-highlight">
+        <div>
+          <p class="tag">Best Efficiency Car</p>
+          <h2>Hyundai Aura</h2>
+          <p>Highest fuel efficiency in the dataset with <strong>28.0 km/l</strong>. This makes it the main highlight of
+            the vehicle analysis section.</p>
+        </div>
+        <img src="hyundai-aura.png" alt="Hyundai Aura car image" />
+      </section>
+
+      <section class="chart-grid">
+        <article class="chart-card">
+          <div class="card-heading">
+            <div>
+              <p>Fuel Type</p>
+              <h3>Fuel Efficiency by Fuel Type</h3>
+            </div>
+          </div>
+          <div class="chart-box"><canvas id="fuelTypeChart"></canvas></div>
+        </article>
+
+        <article class="chart-card">
+          <div class="card-heading">
+            <div>
+              <p>Manufacturer Ranking</p>
+              <h3>Average Mileage by Car Maker</h3>
+            </div>
+          </div>
+          <div class="chart-box"><canvas id="makerChart"></canvas></div>
+        </article>
+
+        <article class="chart-card">
+          <div class="card-heading">
+            <div>
+              <p>Top Cars</p>
+              <h3>Top 8 Cars by Fuel Efficiency</h3>
+            </div>
+          </div>
+          <div class="chart-box"><canvas id="topCarsChart"></canvas></div>
+        </article>
+
+        <article class="chart-card">
+          <div class="card-heading">
+            <div>
+              <p>Engine Impact</p>
+              <h3>Engine Displacement vs Fuel Efficiency</h3>
+            </div><span>cc vs km/l</span>
+          </div>
+          <div class="chart-box"><canvas id="scatterChart"></canvas></div>
+        </article>
+      </section>
+
+      <footer>Phone- +91 626XXX381X <br> Email- harshchandwani09@gmail.com</footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
